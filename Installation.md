@@ -13,6 +13,3 @@ There's also a nixpkg maintained by [@tilpner](https://github.com/tilpner): [gom
 2. Build: `go build`
 
 Simply pull changes (`git pull`) and run `go build` again to update.
-
-## Debugging
-If something doesn't work but it doesn't crash, check the `/tmp/gomuks/debug.log` file for any errors.
