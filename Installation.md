@@ -8,6 +8,11 @@ GitLab CI builds binaries: https://mau.dev/tulir/gomuks/pipelines
 There's also a nixpkg maintained by [@tilpner](https://github.com/tilpner): [gomuks](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/networking/instant-messengers/gomuks/default.nix)
 
 ## Compiling from source
-0. Install [Go](https://golang.org/) 1.10 or higher
-1. Clone the repo (`git clone https://github.com/tulir/gomuks.git`)
-2. Enter the cloned repo and run `go build`
+0. Install [Go](https://golang.org/) 1.12 or higher
+1. Clone the repo: `git clone https://github.com/tulir/gomuks.git && cd gomuks`
+2. Build: `go build`
+
+Simply pull changes (`git pull`) and run `go build` again to update.
+
+## Debugging
+If something doesn't work but it doesn't crash, check the `/tmp/gomuks/debug.log` file for any errors.
