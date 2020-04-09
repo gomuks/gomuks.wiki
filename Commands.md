@@ -3,7 +3,16 @@
 * `/quit` - Close gomuks.
 * `/clearcache` - Clear room state and close gomuks.
 * `/logout` - Log out, clear caches and go back to the login view.
-* `/toggle <rooms/users/baremessages/images/typingnotif>` - Change user preferences.
+* `/toggle <thing>` - Toggle user preferences.
+  * `rooms` - Room list sidebar.
+  * `users` - User list sidebar.
+  * `baremessages` - Bare message mode where the sender name is inline with the messages.
+  * `images` - Text image rendering.
+  * `typingnotif` - Outgoing typing notifications.
+  * `emojis` - `:emoji:` conversion when sending messages.
+  * `html` - HTML input.
+  * `markdown` - Markdown input.
+  * `downloads` - Automatic downloads (this will also prevent `images` from working).
 
 ### Sending special messages
 * `/me <text>` - Send an emote.
