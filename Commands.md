@@ -14,6 +14,10 @@
   * `markdown` - Markdown input.
   * `downloads` - Automatic downloads (this will also prevent `images` from working).
 
+### Media
+* `/download [path]` - Downloads file from selected message. If path is not specified, it defaults to `<download_dir>/<message.body>`. `download_dir` defaults to `$HOME/Downloads`.
+* `/open [path]` - Download file from selected message and open it with `xdg-open`. If path is not specified, the file will be downloaded to the media cache.
+
 ### Sending special messages
 * `/me <text>` - Send an emote.
 * `/notice <text>` - Send a notice (generally used for bot messages).
@@ -55,7 +59,3 @@
 * `/hprof` - Create a heap profile and write it to `gomuks.heap.prof` in the current directory.
 * `/cprof <seconds>` - Profile the CPU usage for the given number of seconds and write it to `gomuks.cpu.prof`.
 * `/trace <seconds>` - Trace calls for the given number of seconds and write traces to `gomuks.trace`.
-
-### Media
-* `/download <path>` - Downloads file from selected message.
-* `/open` - Use xdg-open to open media from selected message.
