@@ -11,6 +11,3 @@
 * Click to select message (for commands such as `/reply` that act on a message)
 * <kbd>Ctrl</kbd> + click on image to open in your default image viewer (`xdg-open`)
 * Click on a username to insert a mention of that user into the composer
-
-### Commands
-See [Commands](https://github.com/tulir/gomuks/wiki/Commands) wiki page
