@@ -13,6 +13,7 @@
   * `html` - HTML input.
   * `markdown` - Markdown input.
   * `downloads` - Automatic downloads (this will also prevent `images` from working).
+  * `notifications` - Desktop notifications.
 
 ### Media
 * `/download [path]` - Downloads file from selected message. If path is not specified, it defaults to `<download_dir>/<message.body>`. `download_dir` defaults to `$HOME/Downloads`.
