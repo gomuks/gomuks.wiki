@@ -8,7 +8,6 @@ Matrix room: [#gomuks:maunium.net](https://matrix.to/#/#gomuks:maunium.net)
 
 ### Setup
 * [Installation](https://github.com/tulir/gomuks/wiki/Installation)
-* [Pantalaimon setup](https://github.com/tulir/gomuks/wiki/Pantalaimon-setup) (TODO)
 
 ### Usage
 * [Commands](https://github.com/tulir/gomuks/wiki/Commands)
