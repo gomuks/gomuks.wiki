@@ -1,9 +1,7 @@
 Once all the basic features are in, I'll start making GitHub releases with precompiled executables and packages. For now, you can either compile from source or download a CI build.
 
 ## Installing a package
-GitLab CI builds binaries: https://mau.dev/tulir/gomuks/pipelines
-
-The dynamic binaries are built with e2ee support and depend on `libolm3`. The static binaries don't depend on anything (not even libc), but don't have e2ee support.
+GitLab CI builds binaries: https://mau.dev/tulir/gomuks/pipelines (currently only available for linux/amd64)
 
 // TODO: make it build debian packages as well ([#137](https://github.com/tulir/gomuks/issues/137))
 
