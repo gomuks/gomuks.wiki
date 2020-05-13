@@ -1,9 +1,11 @@
 ## Installing a package
 The releases on GitHub contain binaries and a debian package: https://github.com/tulir/gomuks/releases
 
-GitLab CI builds binaries for each commit: https://mau.dev/tulir/gomuks/pipelines (currently available for linux/amd64, linux/arm, linux/arm64 and windows/amd64 - If someone knows how to make it cross-compile for macOS, feel free to contribute)
+GitLab CI builds binaries for each commit: https://mau.dev/tulir/gomuks/pipelines (currently available for linux/amd64, linux/arm, linux/arm64 and windows/amd64 - If someone knows how to make it cross-compile for macOS, feel free to contribute).
 
-There are some community maintained packages for several distributions. If you've made a new distro package, please add it to the list below.
+The release and CI binaries are statically built and have no dependencies at all.
+
+There are also community maintained packages for several distributions. If you've made a new distro package, please add it to the list below.
 
 * Arch Linux (AUR): [gomuks](https://aur.archlinux.org/packages/gomuks) and [gomuks-git](https://aur.archlinux.org/packages/gomuks-git)
 * NixOS: [gomuks](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/networking/instant-messengers/gomuks/default.nix)
