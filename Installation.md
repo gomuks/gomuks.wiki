@@ -9,6 +9,7 @@ There are also community maintained packages for several distributions. If you'v
 
 * Arch Linux (AUR): [gomuks](https://aur.archlinux.org/packages/gomuks) and [gomuks-git](https://aur.archlinux.org/packages/gomuks-git)
 * NixOS: [gomuks](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/networking/instant-messengers/gomuks/default.nix)
+* OpenSUSE (OBS): [home:albino:matrix/gomuks](https://build.opensuse.org/package/show/home:albino:matrix/gomuks)
 
 ## Compiling from source
 0. Install [Go](https://golang.org/) 1.13 or higher.
