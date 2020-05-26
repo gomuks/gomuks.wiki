@@ -6,6 +6,8 @@
 * Jump to room: <kbd>Ctrl</kbd> + <kbd>K</kbd>, then <kbd>Tab</kbd> and <kbd>Enter</kbd> to navigate and select room
 * Plaintext mode: <kbd>Ctrl</kbd> + <kbd>L</kbd>
 * Newline: <kbd>Alt</kbd> + <kbd>Enter</kbd>
+* Jump to beginning of typed message: <kbd>↑</kbd>
+* Jump to end of typed message: <kbd>↓</kbd>
 
 ### Mouse
 * Click to select message (for commands such as `/reply` that act on a message)
