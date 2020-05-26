@@ -8,6 +8,7 @@
 * Newline: <kbd>Alt</kbd> + <kbd>Enter</kbd>
 #### message editing
 * Jump to up a line / down a line: <kbd>↑</kbd>, <kbd>↓</kbd>
+* Continuing to press <kbd>↑</kbd> past the current message allows you to edit previous messages
 
 
 ### Mouse
