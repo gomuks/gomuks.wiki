@@ -3,6 +3,7 @@
 * `/quit` - Close gomuks.
 * `/clearcache` - Clear room state and close gomuks.
 * `/logout` - Log out, clear caches and go back to the login view.
+* `/fingerprint` - Shows the Device ID and fingerprint, allowing verification of the session.
 * `/toggle <thing>` - Toggle user preferences.
   * `rooms` - Room list sidebar.
   * `users` - User list sidebar.
