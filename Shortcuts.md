@@ -9,6 +9,7 @@
 #### message editing
 * Jump to up a line / down a line: <kbd>↑</kbd>, <kbd>↓</kbd>
 * Continuing to press <kbd>↑</kbd> past the current message allows you to edit previous messages
+* Trigger auto-completion for emojis and usernames: <kbd>tab</kbd>
 
 
 ### Mouse
