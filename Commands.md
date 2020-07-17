@@ -50,6 +50,11 @@
 * `/ban <user id> [reason]` - Ban a user.
 * `/unban <user id>` - Unban a user.
 
+#### Aliases
+* `/alias add <localpart>` - Add `#<localpart>:your.server` as an address for the current room.
+* `/alias remove <localpart>` - Remove `#<localpart>:your.server` (can be ran in any room).
+* `/alias resolve <alias>` - Resolve `<alias>` or `#<alias>:your.server` and reply with the room ID.
+
 ### Raw events
 * `/send <room id> <event type> <content>` - Send a custom event.
 * `/setstate <room id> <event type> <state key/-> <content>` - Change room state.
