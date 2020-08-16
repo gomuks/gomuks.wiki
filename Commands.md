@@ -15,6 +15,7 @@
   * `markdown` - Markdown input.
   * `downloads` - Automatic downloads (this will also prevent `images` from working).
   * `notifications` - Desktop notifications.
+  * `unverified` - Sending (e2ee keys for) messages to unverified devices. You need restart gomuks for this setting to take effect.
 
 ### Media
 * `/download [path]` - Downloads file from selected message. If path is not specified, it defaults to `<download_dir>/<message.body>`. `download_dir` defaults to `$HOME/Downloads`.
@@ -28,6 +29,18 @@
 * `/reply [text]` - Reply to the selected message. If text is not specified, the next message will be used.
 * `/react <reaction>` - React to the selected message.
 * `/redact [reason]` - Redact the selected message.
+
+### Encryption
+These commands support tab-completing user IDs and device IDs using the displaynames of users/devices.
+
+Accepting incoming interactive verification requests is not yet supported, only outgoing requests via `/verify` work.
+
+* `/fingerprint` - View the fingerprint of your device (for legacy/non-interactive verification).
+* `/devices <user id>` - View the device list of a user.
+* `/device <user id> <device id>` - Show info about a specific device.
+* `/unverify <user id> <device id>` - Un-verify a device.
+* `/blacklist <user id> <device id>` - Blacklist a device. Message keys are never sent to blacklisted devices.
+* `/verify <user id> <device id> [fingerprint]` - Verify a device. If the fingerprint is not provided, interactive emoji verification will be started.
 
 ### Rooms
 #### Creating
