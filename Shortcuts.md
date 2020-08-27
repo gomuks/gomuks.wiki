@@ -8,8 +8,10 @@
 * Newline: <kbd>Alt</kbd> + <kbd>Enter</kbd>
 * Autocompletion: <kbd>Tab</kbd> (emojis, usernames, room aliases and commands)
 
+#### Editing messages
 <kbd>↑</kbd> and <kbd>↓</kbd> can be used at the start and end of the input area to jump to edit the previous or next message respectively.
 
+#### Selecting messages
 After using commands that require selecting messages (e.g. `/reply` and `/redact`), you can move the selection with <kbd>↑</kbd> and <kbd>↓</kbd> confirm with <kbd>Enter</kbd>.
 
 ### Mouse
