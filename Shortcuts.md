@@ -6,13 +6,11 @@
 * Jump to room: <kbd>Ctrl</kbd> + <kbd>K</kbd>, then <kbd>Tab</kbd> and <kbd>Enter</kbd> to navigate and select room
 * Plaintext mode: <kbd>Ctrl</kbd> + <kbd>L</kbd>
 * Newline: <kbd>Alt</kbd> + <kbd>Enter</kbd>
-#### message editing
-* Jump to up a line / down a line: <kbd>↑</kbd>, <kbd>↓</kbd>
-* Continuing to press <kbd>↑</kbd> past the current message allows you to edit previous messages
-* Trigger auto-completion for emojis and usernames: <kbd>tab</kbd>
-#### replying and redacting
-1. Type `/reply` (or `/redact`) followed by <kbd>Enter</kbd>
-2. Choose a message with <kbd>↑</kbd> or <kbd>↓</kbd> followed by <kbd>Enter</kbd>
+* Autocompletion: <kbd>Tab</kbd> (emojis, usernames, room aliases and commands)
+
+<kbd>↑</kbd> and <kbd>↓</kbd> can be used at the start and end of the input area to jump to edit the previous or next message respectively.
+
+After using commands that require selecting messages (e.g. `/reply` and `/redact`), you can move the selection with <kbd>↑</kbd> and <kbd>↓</kbd> confirm with <kbd>Enter</kbd>.
 
 ### Mouse
 * Click to select message (for commands such as `/reply` that act on a message)
