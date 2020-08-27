@@ -10,7 +10,9 @@
 * Jump to up a line / down a line: <kbd>↑</kbd>, <kbd>↓</kbd>
 * Continuing to press <kbd>↑</kbd> past the current message allows you to edit previous messages
 * Trigger auto-completion for emojis and usernames: <kbd>tab</kbd>
-
+#### replying and redacting
+1. Type `/reply` (or `/redact`) followed by <kbd>Enter</kbd>
+2. Choose a message with <kbd>↑</kbd> or <kbd>↓</kbd> followed by <kbd>Enter</kbd>
 
 ### Mouse
 * Click to select message (for commands such as `/reply` that act on a message)
