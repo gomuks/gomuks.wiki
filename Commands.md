@@ -31,7 +31,7 @@
 * `/redact [reason]` - Redact the selected message.
 
 ### Encryption
-These commands support tab-completing user IDs and device IDs using the displaynames of users/devices.
+These commands support tab-completing file paths and user/device IDs using the displaynames of users/devices.
 
 Accepting incoming interactive verification requests is not yet supported, only outgoing requests via `/verify` work.
 
@@ -41,6 +41,9 @@ Accepting incoming interactive verification requests is not yet supported, only 
 * `/unverify <user id> <device id>` - Un-verify a device.
 * `/blacklist <user id> <device id>` - Blacklist a device. Message keys are never sent to blacklisted devices.
 * `/verify <user id> <device id> [fingerprint]` - Verify a device. If the fingerprint is not provided, interactive emoji verification will be started.
+* `/export <path>` - Export all message decryption keys to the given path.
+* `/export-room <path>` - Export message decryption keys for the current room to the given path.
+* `/import <path>` - Import message decryption keys from the given path.
 
 ### Rooms
 #### Creating
