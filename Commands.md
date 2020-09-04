@@ -18,8 +18,11 @@
   * `unverified` - Sending (e2ee keys for) messages to unverified devices. You need restart gomuks for this setting to take effect.
 
 ### Media
+Tab-completing file paths is supported in all these commands.
+
 * `/download [path]` - Downloads file from selected message. If path is not specified, it defaults to `<download_dir>/<message.body>`. `download_dir` defaults to `$HOME/Downloads`.
 * `/open [path]` - Download file from selected message and open it with `xdg-open`. If path is not specified, the file will be downloaded to the media cache.
+* `/upload <path>` - Upload the file at the given path to the current room. Note that to include audio/video file metadata (dimensions and duration), you must have `ffprobe` installed.
 
 ### Sending special messages
 * `/me <text>` - Send an emote.
