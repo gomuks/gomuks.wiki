@@ -11,6 +11,7 @@ There are also community maintained packages for several distributions. If you'v
 * NixOS: [gomuks](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/networking/instant-messengers/gomuks/default.nix)
 * OpenSUSE (OBS): [home:albino:matrix/gomuks](https://build.opensuse.org/package/show/home:albino:matrix/gomuks)
 * Alpine Linux (testing): [gomuks](https://pkgs.alpinelinux.org/packages?name=gomuks&branch=edge)
+* Gentoo (Overlay): [elopez-r-overlay](https://gitlab.com/libre_hackerman/elopez-r-overlay)
 
 ## Compiling from source
 0. Install [Go](https://golang.org/) 1.13 or higher.
