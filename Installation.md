@@ -12,6 +12,7 @@ There are also community maintained packages for several distributions. If you'v
 * OpenSUSE (OBS): [home:albino:matrix/gomuks](https://build.opensuse.org/package/show/home:albino:matrix/gomuks)
 * Alpine Linux (testing): [gomuks](https://pkgs.alpinelinux.org/packages?name=gomuks&branch=edge)
 * Gentoo (Overlay): [elopez-r-overlay](https://gitlab.com/libre_hackerman/elopez-r-overlay)
+* macOS (Homebrew Tap): [aaronraimist/tap/gomuks](https://github.com/aaronraimist/homebrew-tap)
 
 ## Compiling from source
 0. Install [Go](https://golang.org/) 1.13 or higher.
