@@ -16,7 +16,7 @@ There are also community maintained packages for several distributions. If you'v
 
 ## Compiling from source
 0. Install [Go](https://golang.org/) 1.13 or higher.
-   * If you want end-to-end encryption, also install `libolm-dev` and C/C++ compilers. It requires libolm 3.x by default, but 2.x should work if you use `-tags nosas` with `go build`.
+   * If you want end-to-end encryption, also install `libolm-dev` (3.x required, 2.x won't work) and C/C++ compilers.
    * If you don't want encryption, disable CGO with `export CGO_ENABLED=0`.
 1. Clone the repo: `git clone https://github.com/tulir/gomuks.git && cd gomuks`
 2. Build: `go build` (alternatively, use `go install` to build to `$GOPATH/bin` instead of the current directory)
