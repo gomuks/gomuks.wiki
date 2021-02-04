@@ -1,4 +1,4 @@
-If something doesn't work but it doesn't crash, check the `/tmp/gomuks/debug.log` file for any errors.
+If something doesn't work but it doesn't crash, check the `/tmp/gomuks/debug.log` file for any errors. You can override the location of this file with the `DEBUG_DIR` environment variable.
 
 ### Developing
 Set `DEBUG=1` to enable partial deadlock detection and to write panics to stdout instead of a file.
