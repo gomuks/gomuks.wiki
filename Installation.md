@@ -1,9 +1,9 @@
 ## Installing a package
 The releases on GitHub contain binaries and a debian package: https://github.com/tulir/gomuks/releases
 
-GitLab CI builds binaries for each commit: https://mau.dev/tulir/gomuks/pipelines (currently available for linux/amd64, linux/arm, linux/arm64 and windows/amd64 - If someone knows how to make it cross-compile for macOS, feel free to contribute).
+GitLab CI builds binaries for each commit: https://mau.dev/tulir/gomuks/pipelines (currently available for linux/amd64, linux/arm, linux/arm64, darwin/amd64, darwin/arm64 and windows/amd64).
 
-The release and CI binaries are statically built and have no dependencies at all.
+The release and CI binaries for Linux and Windows are statically built and have no dependencies at all. The binaries for macOS require installing libolm, either with `brew install libolm` or by placing `libolm.3.dylib` from the CI in the same directory as the `gomuks` binary.
 
 There are also community maintained packages for several distributions. If you've made a new distro package, please add it to the list below.
 
