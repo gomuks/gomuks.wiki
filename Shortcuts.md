@@ -3,7 +3,7 @@
 
 * Switch rooms: <kbd>Ctrl</kbd> + <kbd>↑</kbd>, <kbd>Ctrl</kbd> + <kbd>↓</kbd>
 * Scroll chat (page): <kbd>PgUp</kbd>, <kbd>PgDown</kbd>
-* Jump to room: <kbd>Ctrl</kbd> + <kbd>K</kbd>, then <kbd>Tab</kbd> and <kbd>Enter</kbd> to navigate and select room
+* Jump to room: <kbd>Ctrl</kbd> + <kbd>K</kbd>, type part of a room's name, then <kbd>Tab</kbd> and <kbd>Enter</kbd> to navigate and select room
 * Plaintext mode: <kbd>Ctrl</kbd> + <kbd>L</kbd>
 * Newline: <kbd>Alt</kbd> + <kbd>Enter</kbd>
 * Autocompletion: <kbd>Tab</kbd> (emojis, usernames, room aliases and commands)
