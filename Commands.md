@@ -32,6 +32,7 @@ Tab-completing file paths is supported in all these commands.
 * `/reply [text]` - Reply to the selected message. If text is not specified, the next message will be used.
 * `/react <reaction>` - React to the selected message.
 * `/redact [reason]` - Redact the selected message.
+* `/edit` - Edit the selected message.
 
 ### Encryption
 These commands support tab-completing file paths and user/device IDs using the displaynames of users/devices.
